@@ -69,6 +69,11 @@ nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content
 .alt{background:var(--deep)}
 .lead h2{font-size:clamp(28px,3.4vw,40px);max-width:22ch;text-wrap:balance}
 .lead p{color:var(--soft);max-width:62ch;margin:14px 0 0}
+.lead.center{text-align:center}
+.lead.center h2,.lead.center p{margin-inline:auto}
+.ask{margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
+.ask h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:18px}
+.soon{font-size:14px;color:var(--soft);margin-top:10px}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
 .card h3{font-size:21px;margin-bottom:10px}
@@ -77,26 +82,11 @@ nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content
 @media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="what" class="band alt">
-  <div class="wrap lead">
+  <div class="wrap lead center">
     <h2>One place where your thinking lives while it's still moving.</h2>
     <p>Most people are the glue between a dozen apps and six AI chat windows. Ignite brings study, research, projects, people, health and a journal into one connected space, so ideas stop getting lost between tools.</p>
-  </div>
-</section>
-
-<style>
-.survey{background:linear-gradient(90deg,var(--deep),color-mix(in srgb,var(--gold) 14%,var(--deep)))}
-.survey .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:center}
-.survey p{color:var(--soft);margin:12px 0 0;max-width:60ch}
-.soon{font-size:14px;color:var(--soft);margin-top:10px;text-align:center}
-@media(max-width:760px){.survey .wrap{grid-template-columns:minmax(0,1fr)}.soon{text-align:start}}
-</style>
-<section id="survey" class="band survey">
-  <div class="wrap">
-    <div class="lead">
-      <h2>Are you a college student? Help shape Ignite.</h2>
-      <p>Five minutes, anonymous. We want to know how you use AI, what worries you about privacy, and what it would take for you to trust what an AI tells you about yourself. No names or emails are collected.</p>
-    </div>
-    <div>
+    <div id="survey" class="ask">
+      <h3>Are you a college student? Help shape Ignite.</h3>
       <a class="btn primary" id="surveyLink" href="#survey" aria-disabled="true">Take the survey</a>
       <div class="soon" id="surveyNote">Opens in December 2026</div>
     </div>
