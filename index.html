@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PhoenixCore Ignite</title>
+<meta name="description" content="Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in. In development, built in Oregon by PhoenixCore.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://phoenixcore.ai/">
+<meta property="og:title" content="PhoenixCore Ignite">
+<meta property="og:description" content="Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in. In development, built in Oregon by PhoenixCore.">
+<meta property="og:image" content="https://phoenixcore.ai/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scattered icons pass through a glowing brain, which sends out a single beam of gold light.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="A one-page website for PhoenixCore and its product Ignite, a private thinking environment in development. A dark navy page with a glowing brain turning scattered noise into a single beam of light, followed by what Ignite is, a student survey invitation and a contact line. Also called a landing page, startup homepage or company one-pager.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
@@ -37,7 +49,7 @@ nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content
 </style>
 <nav aria-label="Main">
   <a class="mark" href="#top">Ignite <span>by PhoenixCore</span></a>
-  <div class="links"><a href="#what">What it is</a><a href="#survey">Survey</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#what">What it is</a><a class="survey-go" href="#survey">Survey</a><a href="#contact">Contact</a></div>
 </nav>
 
 <style>
@@ -58,8 +70,8 @@ nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content
 <header id="top" class="band hero">
   <div class="wrap">
     <h1>Clear the noise. Keep your thinking your own.</h1>
-    <p>Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in and designed so the company behind it can't read what you put there.</p>
-    <div class="cta"><a class="btn primary" href="#survey">Take the survey</a><a class="btn ghost" href="#what">What makes it different</a></div>
+    <p>Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in. What you put there is never sold or profiled, it is read on your own device wherever possible, and nothing leaves without your permission.</p>
+    <div class="cta"><a class="btn primary survey-go" href="#survey">Take the survey</a><a class="btn ghost" href="#what">What makes it different</a></div>
     <span class="status"><b>In development.</b> Built in Oregon by PhoenixCore.</span>
   </div>
   <figure class="pic"><img src="hero.jpg" width="1400" height="474" alt="Scattered icons for messages, files and reminders drift in from the left and pass through a glowing brain, which sends out a single beam of gold light to the right."></figure>
@@ -118,6 +130,7 @@ footer p{margin:8px 0 0;color:var(--soft)}
     link.href = SURVEY_URL;
     link.removeAttribute("aria-disabled");
     note.textContent = "Opens in a Google Form";
+    document.querySelectorAll(".survey-go").forEach(a => { a.href = SURVEY_URL; });
   } else {
     link.addEventListener("click", e => { e.preventDefault(); });
     link.style.opacity = ".6";
