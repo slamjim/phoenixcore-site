@@ -4,139 +4,54 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PhoenixCore Ignite</title>
-<meta name="description" content="Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in. In development, built in Oregon by PhoenixCore.">
+<meta name="description" content="Clear the noise. Keep your thinking your own.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://phoenixcore.ai/">
 <meta property="og:title" content="PhoenixCore Ignite">
-<meta property="og:description" content="Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in. In development, built in Oregon by PhoenixCore.">
+<meta property="og:description" content="Clear the noise. Keep your thinking your own.">
 <meta property="og:image" content="https://phoenixcore.ai/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Scattered icons pass through a glowing brain, which sends out a single beam of gold light.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="A one-page website for PhoenixCore and its product Ignite, a private thinking environment in development. A dark navy page with a glowing brain turning scattered noise into a single beam of light, followed by what Ignite is, a student survey invitation and a contact line. Also called a landing page, startup homepage or company one-pager.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
-/* VOICE occasion: a quiet, confident company homepage
-   IDEA the hero image itself: scattered noise on the left, one clear beam on the right
-   PICTURE the noise-to-signal brain, full width under the title
-   COLOUR night navy ground #212437 (the image's own), warm white ink, ember gold #f2b450 accent
-   TYPE Manrope 800 display + Inter text
-   LAYOUT title across the top, picture beneath full width; sections below as wide bands, stacking on phones */
-:root{color-scheme:dark;--bg:#212437;--deep:#191b2b;--panel:#2a2e45;--ink:#f3efe7;--soft:#b9b8c4;--gold:#f2b450;--line:#3a3f5c}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
-a{color:var(--gold)}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin-inline:auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{color-scheme:dark;--bg:#212437;--ink:#f3efe7;--soft:#b9b8c4;--gold:#f2b450;--line:#3a3f5c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3.6svh,40px);padding:20px max(5vw,16px);text-align:center}
+.mark{font-family:Manrope,sans-serif;font-weight:800;font-size:20px}
+.mark span{color:var(--soft);font-weight:500}
+h1{margin:0;font:800 clamp(34px,5.2vw,58px)/1.08 Manrope,Inter,sans-serif;letter-spacing:-.02em}
+h1 span{display:block}
+img{display:block;width:min(100vw,1200px,112svh);height:auto}
+.line{margin:0;font:700 clamp(20px,2.4vw,28px)/1.25 Manrope,Inter,sans-serif;letter-spacing:-.01em;max-width:32ch;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--gold);color:#1b1d2c;font-weight:600;text-decoration:none}
+footer{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:16px;font-size:14px;color:var(--soft)}
+footer a,footer button{color:var(--soft);font:inherit;background:none;border:0;padding:6px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+footer span{padding:6px 0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+dialog{max-width:56ch;margin:auto;padding:28px;border:1px solid var(--line);border-radius:16px;background:#2a2e45;color:var(--ink)}
+dialog::backdrop{background:rgb(10 11 20/.7)}
+dialog p{margin:0 0 20px}
 </style>
 </head>
 <body>
-
-<style>
-nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:18px max(5vw,16px);max-width:1180px;margin-inline:auto}
-.mark{font-family:Manrope,sans-serif;font-weight:800;font-size:20px;letter-spacing:.01em;color:var(--ink);text-decoration:none}
-.mark span{color:var(--soft);font-weight:500}
-.links{display:flex;flex-wrap:wrap;gap:6px 22px}
-.links a{color:var(--soft);text-decoration:none;font-size:15px;padding:8px 0}
-.links a:hover,.links a:focus-visible{color:var(--ink)}
-</style>
-<nav aria-label="Main">
-  <a class="mark" href="#top">Ignite <span>by PhoenixCore</span></a>
-  <div class="links"><a href="#what">What it is</a><a class="survey-go" href="#survey">Survey</a><a href="#contact">Contact</a></div>
-</nav>
-
-<style>
-.hero{padding-top:clamp(20px,4vw,48px);padding-bottom:0}
-.hero .wrap{text-align:center}
-.hero h1{font-size:clamp(34px,5.2vw,58px);font-weight:800;max-width:15ch;margin-inline:auto;text-wrap:balance}
-.hero p{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:58ch;margin:18px auto 0;text-wrap:pretty}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;justify-content:center}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
-.btn.primary{background:var(--gold);color:#1b1d2c}
-.btn.ghost{border:1px solid var(--line);color:var(--ink)}
-.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.pic{margin:clamp(12px,2vw,28px) auto 0;max-width:1400px;padding-bottom:clamp(16px,3vw,40px)}
-.pic img{display:block;width:100%;height:auto}
-.status{display:inline-block;margin-top:22px;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
-.status b{color:var(--gold);font-weight:600}
-</style>
-<header id="top" class="band hero">
-  <div class="wrap">
-    <h1>Clear the noise. Keep your thinking your own.</h1>
-    <p>Ignite is a private thinking environment: one place for your study, research, projects and journal, with AI built in. It is being designed for privacy. Everything you put in it will live in your own encrypted vault, which PhoenixCore cannot read. When Ignite sends a question out to an outside AI model to get your answer, it will do its best to strip out anything that identifies you first. PhoenixCore will keep only your account and anonymous usage data, and will never sell either.</p>
-    <div class="cta"><a class="btn primary survey-go" href="#survey">Take the survey</a><a class="btn ghost" href="#what">What makes it different</a></div>
-    <span class="status"><b>In development.</b> Built in Oregon by PhoenixCore.</span>
-  </div>
-  <figure class="pic"><img src="hero.jpg" width="1400" height="474" alt="Scattered icons for messages, files and reminders drift in from the left and pass through a glowing brain, which sends out a single beam of gold light to the right."></figure>
-</header>
-
-<style>
-.alt{background:var(--deep)}
-.lead h2{font-size:clamp(28px,3.4vw,40px);max-width:22ch;text-wrap:balance}
-.lead p{color:var(--soft);max-width:62ch;margin:14px 0 0}
-.lead.center{text-align:center}
-.lead.center h2,.lead.center p{margin-inline:auto}
-.ask{margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
-.ask h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:18px}
-.soon{font-size:14px;color:var(--soft);margin-top:10px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
-.card h3{font-size:21px;margin-bottom:10px}
-.card p{margin:0;color:var(--soft)}
-.dot{width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px color-mix(in srgb,var(--gold) 20%,transparent);margin-bottom:18px}
-@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="what" class="band alt">
-  <div class="wrap lead center">
-    <h2>One place where your thinking lives while it's still moving.</h2>
-    <p>Most people are the glue between a dozen apps and six AI chat windows. Ignite brings study, research, projects, people, health and a journal into one connected space, so ideas stop getting lost between tools.</p>
-    <div id="survey" class="ask">
-      <h3>Students especially welcome. Help shape Ignite.</h3>
-      <a class="btn primary" id="surveyLink" href="#survey" aria-disabled="true">Take the survey</a>
-      <div class="soon" id="surveyNote">Opens in December 2026</div>
-    </div>
-  </div>
-</section>
-
-<style>
-footer{border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:baseline}
-footer h2{font-size:clamp(24px,2.6vw,30px)}
-footer p{margin:8px 0 0;color:var(--soft)}
-.mail{font-size:18px;font-weight:600;white-space:nowrap}
-.fine{font-size:14px;color:var(--soft);margin-top:28px}
-</style>
-<footer id="contact" class="band">
-  <div class="wrap">
-    <h2>Get in touch</h2>
-    <a class="mail" href="mailto:hello@phoenixcore.ai">hello@phoenixcore.ai</a>
-  </div>
-  <div class="wrap fine">© 2026 PhoenixCore · Oregon, USA</div>
+<main>
+  <div class="mark">Ignite <span>by PhoenixCore</span></div>
+  <h1><span>Clear the noise.</span><span>Keep your thinking your own.</span></h1>
+  <a class="btn" href="https://forms.gle/UjzkV32UP3nhF6x26">Take the survey</a>
+  <img src="hero.jpg" width="1400" height="474" alt="Scattered icons for messages, files and reminders drift in from the left and pass through a glowing brain, which sends out a single beam of gold light to the right.">
+  <p class="line">One place where your thinking lives while it's still moving.</p>
+</main>
+<footer>
+  <span>In development</span>
+  <a href="mailto:hello@phoenixcore.ai">hello@phoenixcore.ai</a>
+  <button type="button" onclick="privacy.showModal()">Privacy</button>
 </footer>
-
-<script>
-{
-  const SURVEY_URL = "https://forms.gle/UjzkV32UP3nhF6x26";
-  const link = document.getElementById("surveyLink");
-  const note = document.getElementById("surveyNote");
-  if (SURVEY_URL) {
-    link.href = SURVEY_URL;
-    link.removeAttribute("aria-disabled");
-    note.textContent = "Opens in a Google Form";
-    document.querySelectorAll(".survey-go").forEach(a => { a.href = SURVEY_URL; });
-  } else {
-    link.addEventListener("click", e => { e.preventDefault(); });
-    link.style.opacity = ".6";
-    link.style.cursor = "default";
-  }
-}
-</script>
+<dialog id="privacy" aria-label="Privacy"><p>It is being designed for privacy. Everything you put in it will live in your own encrypted vault, which PhoenixCore cannot read. When Ignite sends a question out to an outside AI model to get your answer, it will do its best to strip out anything that identifies you first. PhoenixCore will keep only your account and anonymous usage data, and will never sell either.</p><form method="dialog"><button class="btn" style="border:0;font:inherit;font-weight:600;cursor:pointer">Close</button></form></dialog>
 </body>
 </html>
